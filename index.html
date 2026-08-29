@@ -1,0 +1,2458 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Viki & Shanti | Wedding Invitation</title>
+
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+      rel="stylesheet">
+
+
+<style>
+
+/* =========================================================
+   =========================================================
+
+       ⭐⭐⭐ TEMPAT GANTI SEMUA BACKGROUND ⭐⭐⭐
+
+       CUKUP GANTI NAMA FILE DI BAGIAN INI
+
+   =========================================================
+   ========================================================= */
+
+
+/* 1. COVER / PEMBUKA */
+
+:root {
+
+    --BG-COVER:
+        url("foto prewed 2.jpeg");
+
+
+    /* 2. BACKGROUND PASANGAN */
+
+    --BG-COUPLE:
+        url("foto prewed 3.jpeg");
+
+
+    /* 3. BACKGROUND COUNTDOWN */
+
+    --BG-COUNTDOWN:
+        url("foto prewed 3.jpeg");
+
+
+    /* 4. BACKGROUND DETAIL ACARA */
+
+    --BG-ACARA:
+        url("foto prewed 2.jpeg");
+
+
+    /* 5. BACKGROUND KISAH CINTA */
+
+    --BG-KISAH:
+        url("foto prewed 2.jpeg");
+
+
+    /* 6. BACKGROUND GALERI */
+
+    --BG-GALERI:
+        url("foto prewed 3.jpeg");
+
+
+    /* 7. BACKGROUND RSVP */
+
+    --BG-RSVP:
+        url("foto prewed 3.jpeg");
+
+
+    /* 8. BACKGROUND GIFT */
+
+    --BG-GIFT:
+        url("foto prewed 3.jpeg");
+
+
+
+    /* WARNA */
+
+    --gold: #d4af65;
+
+    --gold2: #f0d58d;
+
+    --dark: #070707;
+
+    --gray: #999;
+
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    margin: 0;
+
+    font-family: 'Montserrat', sans-serif;
+
+    background: #070707;
+
+    color: white;
+
+    overflow-x: hidden;
+
+}
+
+
+body.locked {
+
+    overflow: hidden;
+
+}
+
+
+img {
+
+    width: 100%;
+
+    display: block;
+
+}
+
+
+button,
+input,
+select,
+textarea {
+
+    font-family: inherit;
+
+}
+
+
+a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+
+/* =========================================================
+   OPENING
+========================================================= */
+
+#opening {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.55),
+            rgba(0,0,0,.88)
+        ),
+
+        var(--BG-COVER);
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    transition: 1s ease;
+
+}
+
+
+.opening-content {
+
+    padding: 25px;
+
+    animation: fadeUp 1.5s ease;
+
+}
+
+
+.opening-small {
+
+    color: var(--gold2);
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+
+}
+
+
+.opening-title {
+
+    margin-top: 20px;
+
+    font-family: 'Cinzel', serif;
+
+    font-size: clamp(45px,9vw,90px);
+
+    font-weight: 400;
+
+}
+
+
+.ampersand {
+
+    color: var(--gold);
+
+    font-family: 'Playfair Display', serif;
+
+    font-style: italic;
+
+}
+
+
+.opening-date {
+
+    margin-top: 20px;
+
+    color: #ddd;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+}
+
+
+.guest {
+
+    margin-top: 35px;
+
+    color: #aaa;
+
+    font-size: 12px;
+
+}
+
+
+#guestName {
+
+    margin-top: 8px;
+
+    color: var(--gold2);
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 24px;
+
+}
+
+
+.open-btn {
+
+    margin-top: 30px;
+
+    padding: 14px 28px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 30px;
+
+    background: transparent;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+
+.open-btn:hover {
+
+    background: var(--gold);
+
+    color: black;
+
+}
+
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+main {
+
+    display: none;
+
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.30),
+            rgba(0,0,0,.88)
+        ),
+
+        var(--BG-COVER);
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+}
+
+
+.hero-subtitle {
+
+    color: var(--gold2);
+
+    font-size: 11px;
+
+    letter-spacing: 6px;
+
+}
+
+
+.hero-title {
+
+    margin: 20px 0;
+
+    font-family: 'Cinzel', serif;
+
+    font-size: clamp(45px,10vw,100px);
+
+    font-weight: 400;
+
+}
+
+
+.hero-date {
+
+    color: #ddd;
+
+    letter-spacing: 5px;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   SECTION UMUM
+========================================================= */
+
+section {
+
+    padding: 90px 20px;
+
+}
+
+
+.container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+}
+
+
+.section-title {
+
+    text-align: center;
+
+    margin-bottom: 50px;
+
+}
+
+
+.section-title span {
+
+    color: var(--gold);
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+}
+
+
+.section-title h2 {
+
+    margin-top: 12px;
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 35px;
+
+    font-weight: 400;
+
+}
+
+
+.section-title p {
+
+    margin-top: 12px;
+
+    color: var(--gray);
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   COUPLE
+========================================================= */
+
+.couple {
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.65),
+            rgba(0,0,0,.90)
+        ),
+
+        var(--BG-COUPLE);
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+}
+
+
+.couple-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 100px 1fr;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+
+.person {
+
+    text-align: center;
+
+}
+
+
+.person img {
+
+    width: 230px;
+
+    height: 310px;
+
+    object-fit: cover;
+
+    margin: auto;
+
+    border-radius: 120px 120px 15px 15px;
+
+    border: 1px solid var(--gold);
+
+    padding: 5px;
+
+}
+
+
+.person h3 {
+
+    margin-top: 20px;
+
+    color: var(--gold2);
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 29px;
+
+}
+
+
+.person p {
+
+    margin-top: 8px;
+
+    color: #aaa;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+}
+
+
+.heart {
+
+    color: var(--gold);
+
+    font-size: 38px;
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   COUNTDOWN
+========================================================= */
+
+.countdown-section {
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.72),
+            rgba(0,0,0,.90)
+        ),
+
+        var(--BG-COUNTDOWN);
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+}
+
+
+.countdown {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 12px;
+
+}
+
+
+.time-box {
+
+    padding: 25px 10px;
+
+    text-align: center;
+
+    border: 1px solid rgba(212,175,101,.4);
+
+    background: rgba(0,0,0,.45);
+
+}
+
+
+.time-box strong {
+
+    display: block;
+
+    color: var(--gold2);
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 35px;
+
+}
+
+
+.time-box span {
+
+    color: #aaa;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+
+/* =========================================================
+   DETAIL ACARA
+========================================================= */
+
+.event {
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.68),
+            rgba(0,0,0,.90)
+        ),
+
+        var(--BG-ACARA);
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+}
+
+
+.event-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2,1fr);
+
+    gap: 25px;
+
+}
+
+
+.event-card {
+
+    padding: 40px 25px;
+
+    text-align: center;
+
+    background: rgba(10,10,10,.72);
+
+    border: 1px solid #493b22;
+
+}
+
+
+.event-icon {
+
+    font-size: 35px;
+
+    color: var(--gold);
+
+}
+
+
+.event-card h3 {
+
+    margin: 20px 0;
+
+    color: var(--gold2);
+
+    font-family: 'Cinzel', serif;
+
+}
+
+
+.event-card p {
+
+    color: #aaa;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+}
+
+
+.map-btn {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    padding: 11px 20px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 30px;
+
+    color: var(--gold2);
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   KISAH CINTA
+========================================================= */
+
+.story {
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.68),
+            rgba(0,0,0,.90)
+        ),
+
+        var(--BG-KISAH);
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+}
+
+
+.timeline {
+
+    max-width: 750px;
+
+    margin: auto;
+
+    position: relative;
+
+}
+
+
+.timeline::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    bottom: 0;
+
+    left: 50%;
+
+    width: 1px;
+
+    background: #5a4726;
+
+}
+
+
+.story-item {
+
+    position: relative;
+
+    width: 50%;
+
+    padding: 20px 40px;
+
+}
+
+
+.story-item:nth-child(even) {
+
+    margin-left: 50%;
+
+}
+
+
+.story-item::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 30px;
+
+    width: 10px;
+
+    height: 10px;
+
+    border-radius: 50%;
+
+    background: var(--gold);
+
+}
+
+
+.story-item:nth-child(odd)::after {
+
+    right: -5px;
+
+}
+
+
+.story-item:nth-child(even)::after {
+
+    left: -5px;
+
+}
+
+
+.story-item h3 {
+
+    color: var(--gold2);
+
+    font-family: 'Playfair Display', serif;
+
+}
+
+
+.story-item p {
+
+    margin-top: 8px;
+
+    color: #aaa;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   GALERI
+========================================================= */
+
+.gallery {
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.72),
+            rgba(0,0,0,.92)
+        ),
+
+        var(--BG-GALERI);
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+}
+
+
+.gallery-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 10px;
+
+}
+
+
+.gallery-item {
+
+    height: 300px;
+
+    overflow: hidden;
+
+}
+
+
+.gallery-item img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .5s;
+
+}
+
+
+.gallery-item:hover img {
+
+    transform: scale(1.08);
+
+}
+
+
+/* =========================================================
+   RSVP
+========================================================= */
+
+.rsvp {
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.68),
+            rgba(0,0,0,.90)
+        ),
+
+        var(--BG-RSVP);
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+}
+
+
+.rsvp-form {
+
+    max-width: 600px;
+
+    margin: auto;
+
+}
+
+
+.form-group {
+
+    margin-bottom: 15px;
+
+}
+
+
+input,
+select,
+textarea {
+
+    width: 100%;
+
+    padding: 15px;
+
+    background: rgba(0,0,0,.55);
+
+    border: 1px solid #444;
+
+    color: white;
+
+    outline: none;
+
+}
+
+
+select option {
+
+    background: #111;
+
+}
+
+
+textarea {
+
+    min-height: 120px;
+
+}
+
+
+.submit-btn {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    background: var(--gold);
+
+    color: #000;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================================
+   GIFT
+========================================================= */
+
+.gift {
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.68),
+            rgba(0,0,0,.90)
+        ),
+
+        var(--BG-GIFT);
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+}
+
+
+.gift-card {
+
+    max-width: 500px;
+
+    margin: auto;
+
+    padding: 40px 25px;
+
+    text-align: center;
+
+    background: rgba(0,0,0,.60);
+
+    border: 1px solid #493b22;
+
+}
+
+
+.gift-icon {
+
+    font-size: 45px;
+
+}
+
+
+.gift-card h3 {
+
+    margin-top: 15px;
+
+    color: var(--gold2);
+
+    font-family: 'Cinzel', serif;
+
+}
+
+
+.gift-card p {
+
+    margin: 15px 0;
+
+    color: #aaa;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+.account {
+
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    border: 1px solid var(--gold);
+
+    color: var(--gold2);
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+
+    padding: 70px 20px;
+
+    text-align: center;
+
+    background: #050505;
+
+}
+
+
+footer h2 {
+
+    color: var(--gold2);
+
+    font-family: 'Cinzel', serif;
+
+    font-weight: 400;
+
+}
+
+
+footer p {
+
+    margin-top: 15px;
+
+    color: #777;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   MUSIK
+========================================================= */
+
+#musicBtn {
+
+    position: fixed;
+
+    right: 20px;
+
+    bottom: 20px;
+
+    z-index: 1000;
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--gold);
+
+    background: rgba(0,0,0,.8);
+
+    color: var(--gold2);
+
+    cursor: pointer;
+
+}
+
+
+.playing {
+
+    animation: rotateMusic 3s linear infinite;
+
+}
+
+
+/* =========================================================
+   BUNGA
+========================================================= */
+
+.flower {
+
+    position: fixed;
+
+    top: -30px;
+
+    z-index: 999;
+
+    pointer-events: none;
+
+    animation: fall linear forwards;
+
+}
+
+
+/* =========================================================
+   ANIMASI
+========================================================= */
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+@keyframes fall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(360deg);
+
+    }
+
+}
+
+
+@keyframes rotateMusic {
+
+    from {
+
+        transform: rotate(0);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:700px) {
+
+    .hero,
+    .couple,
+    .countdown-section,
+    .event,
+    .story,
+    .gallery,
+    .rsvp,
+    .gift {
+
+        background-attachment: scroll;
+
+    }
+
+
+    .couple-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .heart {
+
+        margin: 5px 0;
+
+    }
+
+
+    .event-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .countdown {
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+
+    .gallery-grid {
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+
+    .gallery-item {
+
+        height: 220px;
+
+    }
+
+
+    .timeline::before {
+
+        left: 10px;
+
+    }
+
+
+    .story-item {
+
+        width: 100%;
+
+        margin-left: 0 !important;
+
+        padding-left: 35px;
+
+        padding-right: 10px;
+
+    }
+
+
+    .story-item:nth-child(odd)::after,
+    .story-item:nth-child(even)::after {
+
+        left: 5px;
+
+        right: auto;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body class="locked">
+
+
+<!-- =========================================================
+     OPENING
+========================================================= -->
+
+<div id="opening">
+
+<div class="opening-content">
+
+<div class="opening-small">
+THE WEDDING OF
+</div>
+
+
+<h1 class="opening-title">
+
+Viki
+
+<span class="ampersand">&</span>
+
+Shanti
+
+</h1>
+
+
+<div class="opening-date">
+12 • 12 • 2026
+</div>
+
+
+<div class="guest">
+Kepada Yth.
+</div>
+
+
+<div id="guestName">
+Tamu Undangan
+</div>
+
+
+<button
+class="open-btn"
+onclick="openInvitation()">
+
+✨ BUKA UNDANGAN
+
+</button>
+
+</div>
+
+</div>
+
+
+
+<!-- =========================================================
+     MAIN
+========================================================= -->
+
+<main id="main">
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<div class="hero-subtitle">
+WE ARE GETTING MARRIED
+</div>
+
+
+<h1 class="hero-title">
+
+Viki
+
+<span class="ampersand">&</span>
+
+Shanti
+
+</h1>
+
+
+<div class="hero-date">
+12 DECEMBER 2026
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================================
+     COUPLE
+========================================================= -->
+
+<section class="couple">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>THE BRIDE & GROOM</span>
+
+<h2>Pasangan Mempelai</h2>
+
+<p>
+Dengan penuh kebahagiaan kami mengundang
+Anda untuk menjadi bagian dari hari istimewa kami.
+</p>
+
+</div>
+
+
+<div class="couple-grid">
+
+
+<div class="person">
+
+<img
+src="images/shanti.jpg"
+alt="">
+
+<h3>
+Shanti
+</h3>
+
+<p>
+Putri dari Bapak Nama Ayah
+<br>
+& Ibu Nama Ibu
+</p>
+
+</div>
+
+
+<div class="heart">
+♡
+</div>
+
+
+<div class="person">
+
+<img
+src="images/viki.jpg"
+alt="">
+
+<h3>
+Viki
+</h3>
+
+<p>
+Putra dari Bapak Nama Ayah
+<br>
+& Ibu Nama Ibu
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================================
+     COUNTDOWN
+========================================================= -->
+
+<section class="countdown-section">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>SAVE THE DATE</span>
+
+<h2>Menuju Hari Bahagia</h2>
+
+</div>
+
+
+<div class="countdown">
+
+<div class="time-box">
+<strong id="days">00</strong>
+<span>HARI</span>
+</div>
+
+
+<div class="time-box">
+<strong id="hours">00</strong>
+<span>JAM</span>
+</div>
+
+
+<div class="time-box">
+<strong id="minutes">00</strong>
+<span>MENIT</span>
+</div>
+
+
+<div class="time-box">
+<strong id="seconds">00</strong>
+<span>DETIK</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================================
+     DETAIL ACARA
+========================================================= -->
+
+<section class="event">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>OUR SPECIAL DAY</span>
+
+<h2>Detail Acara</h2>
+
+</div>
+
+
+<div class="event-grid">
+
+
+<div class="event-card">
+
+<div class="event-icon">
+♡
+</div>
+
+<h3>
+Akad Nikah
+</h3>
+
+<p>
+
+Sabtu
+
+<br>
+
+12 Desember 2026
+
+<br><br>
+
+08.00 WIB – Selesai
+
+<br><br>
+
+Gedung / Rumah
+
+<br>
+
+Alamat Lengkap Acara
+
+</p>
+
+
+<a
+href="https://maps.app.goo.gl/gLVWhe7XwJF5mHke7"
+target="_blank"
+class="map-btn">
+
+📍 Lihat Lokasi
+
+</a>
+
+</div>
+
+
+
+<div class="event-card">
+
+<div class="event-icon">
+✦
+</div>
+
+<h3>
+Resepsi
+</h3>
+
+<p>
+
+Sabtu
+
+<br>
+
+12 Desember 2026
+
+<br><br>
+
+11.00 WIB – 14.00 WIB
+
+<br><br>
+
+Gedung / Rumah
+
+<br>
+
+Alamat Lengkap Acara
+
+</p>
+
+
+<a
+href="https://maps.google.com"
+target="_blank"
+class="map-btn">
+
+📍 Lihat Lokasi
+
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================================
+     KISAH CINTA
+========================================================= -->
+
+<section class="story">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>OUR JOURNEY</span>
+
+<h2>Kisah Cinta Kami</h2>
+
+</div>
+
+
+<div class="timeline">
+
+
+<div class="story-item">
+
+<h3>
+2021 — Pertemuan
+</h3>
+
+<p>
+Semua berawal dari sebuah pertemuan sederhana
+yang kemudian menjadi awal perjalanan panjang kami.
+</p>
+
+</div>
+
+
+<div class="story-item">
+
+<h3>
+2022 — Mengenal
+</h3>
+
+<p>
+Kami mulai mengenal satu sama lain,
+berbagi cerita, mimpi dan harapan.
+</p>
+
+</div>
+
+
+<div class="story-item">
+
+<h3>
+2024 — Lamaran
+</h3>
+
+<p>
+Dengan penuh keyakinan, kami memutuskan
+untuk melangkah ke jenjang yang lebih serius.
+</p>
+
+</div>
+
+
+<div class="story-item">
+
+<h3>
+2026 — Pernikahan
+</h3>
+
+<p>
+Kini kami siap memulai perjalanan baru
+sebagai pasangan suami istri.
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================================
+     GALERI
+========================================================= -->
+
+<section class="gallery">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>OUR MOMENTS</span>
+
+<h2>Galeri Foto</h2>
+
+</div>
+
+
+<div class="gallery-grid">
+
+
+<div class="gallery-item">
+<img src="images/galeri1.jpg">
+</div>
+
+
+<div class="gallery-item">
+<img src="images/galeri2.jpg">
+</div>
+
+
+<div class="gallery-item">
+<img src="images/galeri3.jpg">
+</div>
+
+
+<div class="gallery-item">
+<img src="images/galeri4.jpg">
+</div>
+
+
+<div class="gallery-item">
+<img src="images/galeri5.jpg">
+</div>
+
+
+<div class="gallery-item">
+<img src="images/galeri6.jpg">
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================================
+     RSVP
+========================================================= -->
+
+<section class="rsvp">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>RSVP</span>
+
+<h2>Konfirmasi Kehadiran</h2>
+
+<p>
+Mohon konfirmasi kehadiran Anda.
+</p>
+
+</div>
+
+
+<form
+class="rsvp-form"
+onsubmit="sendRSVP(event)">
+
+
+<div class="form-group">
+
+<input
+type="text"
+id="name"
+placeholder="Nama Anda"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<select
+id="attendance"
+required>
+
+<option value="">
+Konfirmasi Kehadiran
+</option>
+
+<option value="Hadir">
+Saya akan hadir
+</option>
+
+<option value="Tidak Hadir">
+Maaf, saya tidak dapat hadir
+</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<input
+type="number"
+id="people"
+min="1"
+max="10"
+placeholder="Jumlah orang"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<textarea
+id="message"
+placeholder="Ucapan & doa untuk kedua mempelai"></textarea>
+
+</div>
+
+
+<button
+type="submit"
+class="submit-btn">
+
+💬 KIRIM KE WHATSAPP
+
+</button>
+
+
+</form>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================================
+     GIFT
+========================================================= -->
+
+<section class="gift">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>WEDDING GIFT</span>
+
+<h2>Hadiah Pernikahan</h2>
+
+</div>
+
+
+<div class="gift-card">
+
+<div class="gift-icon">
+🎁
+</div>
+
+
+<h3>
+Tanda Kasih
+</h3>
+
+
+<p>
+
+Doa restu Anda merupakan hadiah terindah
+bagi kami. Namun apabila ingin memberikan
+tanda kasih, dapat melalui rekening berikut.
+
+</p>
+
+
+<div
+class="account"
+onclick="copyAccount()">
+
+💳 DANA
+
+<br>
+
+<strong id="accountNumber">
+085780343116
+</strong>
+
+<br>
+
+a.n. Viki Ruspiandi
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+<h2>
+Viki & Shanti
+</h2>
+
+<p>
+Terima kasih telah menjadi bagian
+dari hari bahagia kami.
+</p>
+
+<p>
+© 2026 Wedding Invitation
+</p>
+
+</footer>
+
+
+</main>
+
+
+
+<!-- =========================================================
+     MUSIK
+========================================================= -->
+
+<audio
+id="music"
+loop>
+
+<source
+src="Lagu Pernikahan Kita.mp3"
+type="audio/mpeg">
+
+</audio>
+
+
+<button
+id="musicBtn"
+onclick="toggleMusic()">
+
+🎵
+
+</button>
+
+
+
+<script>
+
+
+/* =========================================================
+   TANGGAL PERNIKAHAN
+========================================================= */
+
+const weddingDate =
+new Date(
+"Februarri 01, 2027 08:00:00"
+).getTime();
+
+
+
+/* =========================================================
+   BUKA UNDANGAN
+========================================================= */
+
+function openInvitation() {
+
+const opening =
+document.getElementById("opening");
+
+const main =
+document.getElementById("main");
+
+
+opening.style.opacity = "0";
+
+
+setTimeout(function() {
+
+opening.style.display = "none";
+
+main.style.display = "block";
+
+document.body.classList.remove("locked");
+
+playMusic();
+
+},800);
+
+}
+
+
+
+/* =========================================================
+   COUNTDOWN
+========================================================= */
+
+function updateCountdown() {
+
+const now =
+new Date().getTime();
+
+
+const distance =
+weddingDate - now;
+
+
+if(distance <= 0) {
+
+document.getElementById("days").innerText = "00";
+
+document.getElementById("hours").innerText = "00";
+
+document.getElementById("minutes").innerText = "00";
+
+document.getElementById("seconds").innerText = "00";
+
+return;
+
+}
+
+
+const days =
+Math.floor(
+distance /
+(1000*60*60*24)
+);
+
+
+const hours =
+Math.floor(
+(distance %
+(1000*60*60*24))
+/
+(1000*60*60)
+);
+
+
+const minutes =
+Math.floor(
+(distance %
+(1000*60*60))
+/
+(1000*60)
+);
+
+
+const seconds =
+Math.floor(
+(distance %
+(1000*60))
+/
+1000
+);
+
+
+document.getElementById("days").innerText =
+String(days).padStart(2,"0");
+
+
+document.getElementById("hours").innerText =
+String(hours).padStart(2,"0");
+
+
+document.getElementById("minutes").innerText =
+String(minutes).padStart(2,"0");
+
+
+document.getElementById("seconds").innerText =
+String(seconds).padStart(2,"0");
+
+}
+
+
+setInterval(
+updateCountdown,
+1000
+);
+
+updateCountdown();
+
+
+
+/* =========================================================
+   MUSIK
+========================================================= */
+
+const music =
+document.getElementById("music");
+
+
+const musicBtn =
+document.getElementById("musicBtn");
+
+
+function playMusic() {
+
+music.play()
+.then(function() {
+
+musicBtn.classList.add("playing");
+
+})
+.catch(function() {
+
+console.log(
+"Autoplay diblokir browser."
+);
+
+});
+
+}
+
+
+function toggleMusic() {
+
+if(music.paused) {
+
+music.play();
+
+musicBtn.classList.add("playing");
+
+musicBtn.innerHTML = "🎵";
+
+}
+
+else {
+
+music.pause();
+
+musicBtn.classList.remove("playing");
+
+musicBtn.innerHTML = "🔇";
+
+}
+
+}
+
+
+
+/* =========================================================
+   RSVP WHATSAPP
+========================================================= */
+
+function sendRSVP(event) {
+
+event.preventDefault();
+
+
+/* ==============================================
+   GANTI NOMOR WHATSAPP DI SINI
+============================================== */
+
+const phone =
+"+6285780343116";
+
+
+const name =
+document.getElementById("name").value;
+
+
+const attendance =
+document.getElementById("attendance").value;
+
+
+const people =
+document.getElementById("people").value;
+
+
+const message =
+document.getElementById("message").value;
+
+
+const text =
+
+`Assalamu'alaikum.
+
+Saya ${name} ingin melakukan konfirmasi
+kehadiran pada acara pernikahan
+Viki & Shanti.
+
+Nama: ${name}
+
+Konfirmasi: ${attendance}
+
+Jumlah tamu: ${people} orang
+
+Ucapan:
+${message}
+
+Terima kasih.`;
+
+
+const url =
+
+"https://wa.me/" +
+phone +
+"?text=" +
+encodeURIComponent(text);
+
+
+window.open(
+url,
+"_blank"
+);
+
+}
+
+
+
+/* =========================================================
+   COPY REKENING
+========================================================= */
+
+function copyAccount() {
+
+const number =
+document
+.getElementById("accountNumber")
+.innerText;
+
+
+navigator.clipboard
+.writeText(number)
+.then(function() {
+
+alert(
+"Nomor rekening berhasil disalin."
+);
+
+});
+
+}
+
+
+
+/* =========================================================
+   NAMA TAMU DARI LINK
+========================================================= */
+
+function getGuestName() {
+
+const params =
+new URLSearchParams(
+window.location.search
+);
+
+
+const guest =
+params.get("to");
+
+
+if(guest) {
+
+document.getElementById(
+"guestName"
+).innerText =
+guest.replace(/\+/g," ");
+
+}
+
+}
+
+
+getGuestName();
+
+
+
+/* =========================================================
+   BUNGA JATUH
+========================================================= */
+
+function createFlower() {
+
+const flower =
+document.createElement("div");
+
+
+flower.className =
+"flower";
+
+
+const flowers = [
+
+"🌸",
+"🌺",
+"🌼",
+"✨"
+
+];
+
+
+flower.innerText =
+flowers[
+Math.floor(
+Math.random() *
+flowers.length
+)
+];
+
+
+flower.style.left =
+Math.random()*100 +
+"vw";
+
+
+flower.style.fontSize =
+(10+Math.random()*15) +
+"px";
+
+
+flower.style.animationDuration =
+(5+Math.random()*5) +
+"s";
+
+
+document.body.appendChild(
+flower
+);
+
+
+setTimeout(function() {
+
+flower.remove();
+
+},10000);
+
+}
+
+
+setInterval(
+createFlower,
+1000
+);
+
+
+</script>
+
+</body>
+</html>
+```
